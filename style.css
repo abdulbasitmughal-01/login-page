@@ -1,0 +1,62 @@
+*{
+    color: whitesmoke;
+}
+
+body{
+    background-image: url(red.jpg);
+    background-size: cover;
+}
+#main{
+    border-radius: 10px;
+    height: 400px;
+    width: 350px;
+    border: 3px solid rgb(29, 20, 20);
+    margin-top: 100px;
+    margin-left: 450px;
+}
+#one{
+    margin-top: 20px;
+    margin-left: 138px;
+    color: whitesmoke;
+}
+#two{
+    margin-left: 30px;
+}
+#three{
+    
+    margin-top: 5px;
+}
+input{
+    margin-left: 30px;
+    border-radius: 5px;
+    height: 25px;
+    width: 200px;
+   background-color: rgba(20, 0 , 0 , 0.2);
+   
+}
+#four{
+    margin-left: 30px;
+    margin-top: 5px;
+}
+#five{
+    margin-top: 10px;
+    margin-left: 30px;
+}
+#six{
+    margin-top: 50px;
+   border-radius: 5px;
+   margin-left: 120px;
+}
+button{
+    height: 25px;
+    width: 100px;
+    background-color: rgba(20, 0 , 0 , 0.2);
+
+}
+#seven{
+    margin-left: 155px;
+}
+#eight{
+    margin-left: 65px;
+    margin-top: 5px;
+}
